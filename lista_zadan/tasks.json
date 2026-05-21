@@ -1,0 +1,28 @@
+{
+  "tasks": [
+    {
+      "name": "Kupi\u0107 jajka",
+      "done": false
+    },
+    {
+      "name": "Umy\u0107 okna",
+      "done": true
+    },
+    {
+      "name": "Poodkurza\u0107",
+      "done": true
+    },
+    {
+      "name": "Posprz\u0105ta\u0107 wielkie pud\u0142a na strychu",
+      "done": false
+    },
+    {
+      "name": "Przestawi\u0107 \u0142\u00f3\u017cko",
+      "done": false
+    },
+    {
+      "name": "Wyrzuci\u0107 \u015bmieci",
+      "done": false
+    }
+  ]
+}
